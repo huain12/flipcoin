@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - flipcoin.zip
+      - flipcoin-ads-heavy.zip
 permissions:
   contents: write
 jobs:
@@ -14,15 +14,15 @@ jobs:
       - name: Extract flipcoin.zip to repository root
         run: |
           set -e
-          test -f flipcoin.zip
+          test -f flipcoin-ads-heavy.zip
           rm -rf /tmp/site && mkdir -p /tmp/site
-          unzip -o flipcoin.zip -d /tmp/site
+          unzip -o flipcoin-ads-heavy.zip -d /tmp/site
           rm -rf /tmp/site/__MACOSX
           INDEX=$(find /tmp/site -name index.html -printf '%d %p\n' | sort -n | head -n 1 | cut -d' ' -f2-)
           if [ -n "$INDEX" ]; then SRC=$(dirname "$INDEX"); else SRC=/tmp/site; fi
           echo "Source: $SRC"
           cp -a "$SRC"/. ./
-          rm -f flipcoin.zip
+          rm -f flipcoin-ads-heavy.zip
           if [ ! -f sitemap.xml ]; then
             printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>' '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' '  <url><loc>https://huain12.github.io/flipcoin/</loc></url>' '</urlset>' > sitemap.xml
           fi
