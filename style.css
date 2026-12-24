@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:linear-gradient(135deg,#0f172a,#312e81,#7c2d12);color:#fff;min-height:100vh}
+body.light{background:linear-gradient(135deg,#fef3c7,#fde68a,#fff7ed);color:#1c1917}
+header,footer{padding:16px;text-align:center}nav a{color:inherit;margin:0 8px;font-weight:700}
+main{max-width:900px;margin:auto;padding:16px}.card{background:rgba(255,255,255,.12);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:24px;text-align:center;margin:18px 0}
+.coin-wrap{perspective:1000px;height:240px;display:flex;align-items:center;justify-content:center}
+.coin{width:200px;height:200px;position:relative;transform-style:preserve-3d;transition:transform 1.6s cubic-bezier(.2,.8,.3,1)}
+.face{position:absolute;inset:0;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:34px;font-weight:900;backface-visibility:hidden;border:8px solid rgba(0,0,0,.15);box-shadow:0 20px 40px rgba(0,0,0,.4),inset 0 0 30px rgba(255,255,255,.5)}
+.gold .face{background:radial-gradient(circle at 35% 30%,#fff7cc,#facc15 45%,#b45309);color:#713f12}
+.silver .face{background:radial-gradient(circle at 35% 30%,#fff,#cbd5e1 45%,#64748b);color:#1e293b}
+.bronze .face{background:radial-gradient(circle at 35% 30%,#ffedd5,#d97706 45%,#7c2d12);color:#431407}
+.tails{transform:rotateY(180deg)}
+button,select,input{padding:12px 18px;border-radius:999px;border:0;font-weight:800;margin:6px;cursor:pointer}
+.primary{background:linear-gradient(90deg,#f59e0b,#ef4444);color:#fff;font-size:20px;box-shadow:0 0 24px #f59e0b}
+.bar{height:22px;background:#334155;border-radius:999px;overflow:hidden;display:flex}.bar div{background:#facc15;transition:width .5s}
+.ad{text-align:center;margin:20px auto;overflow:hidden;max-width:100%}
+:focus-visible{outline:3px solid #38bdf8}@media(prefers-reduced-motion:reduce){.coin{transition:none}}

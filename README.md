@@ -1,2 +1,2 @@
-# flipcoin
-FlipCoin — flip a coin online. Live on GitHub Pages.
+# FlipCoin
+Free 3D online coin flip generator: https://huain12.github.io/flipcoin/
